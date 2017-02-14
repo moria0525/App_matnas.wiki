@@ -2,4 +2,4 @@
 
 Iterations:
  * [[Iteration 0 - Starting]]
- * [[Iteration 1 - Proposition]]
+ * [[Iteration 1 Proposition]]
