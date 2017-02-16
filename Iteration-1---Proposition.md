@@ -1,6 +1,6 @@
 # Iteration 1 - Proposition
 
-During this phase, planned the project.
+During this stage, planned the project.
 
 I downloaded 'Android Studio' and started to learn Android programming.
 
