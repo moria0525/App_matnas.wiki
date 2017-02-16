@@ -1,0 +1,23 @@
+|Date      | Task                 | status |
+|-------|-----------------------|-------------|
+|   21.9.16  |Meeting #1 with client       | Completed |
+|   13.10.16  |Meeting #1 with Mr.Roger Cohen       | Completed |
+|   24.10.16  |[Iteation 0 - Starting](https://github.com/moria0525/App_matnas/wiki/Iteration-0---Starting)       | Completed |
+|   3.11.16  |Meeting #2 with client - create list of Requirements         | Completed |
+|   4.12.16  |submit [Report Proposition](https://github.com/moria0525/App_matnas/wiki/Iteration-1---Proposition#report-proposition)      | Completed |
+|   5.12.16  | downloaded 'Android Studio'       | Completed |
+|   5.12.16-1.2.17  |[build prototype](https://github.com/moria0525/App_matnas/wiki/Iteration-2---Prototype)       | Completed |
+|  16.1.17  |Meeting #2 with Mr.Roger Cohen - prototype       | Completed |
+|   18.1.17  |Meeting #3 with client - prototype      | Completed |
+|   1-11.2.17  |repair prototype, report and create video      | Completed |
+|   12.2.17  |submit report protote!!!!!!!!!!!!!      | Completed |
+|   12.2-1.4.17  |development      |  |
+|   |Meeting with Mr.Roger Cohen       |  |
+|   |Meeting #4 with client       | |
+|   2.4.17 |submit Construction report     |  |
+| 3.4-1.6.17  |devwlopment - con       | |
+|  4.6.17  |Meeting #5 with client       |  |
+|    |Meeting with Mr.Roger Cohen      |  |
+|19.6-21.7|finish project and delivery|
+
+
