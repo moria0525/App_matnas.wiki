@@ -18,10 +18,11 @@ In addition the opened code repository, calender, and project management.
 
 ## A preliminary sketch - screens
 
-![home](https://github.com/moria0525/App_matnas/blob/master/Docs/screen_home.png)
-![contactUs](https://github.com/moria0525/App_matnas/blob/master/Docs/screen_contactUs.png)
-![login](https://github.com/moria0525/App_matnas/blob/master/Docs/screen_login.png)
-![messenger](https://github.com/moria0525/App_matnas/blob/master/Docs/screen_messenger.png)
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/screen_home.png" width="200px" height="350px" />
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/screen_contactUs.png" width="200px" height="350px" />
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/screen_login.png" width="200px" height="350px" />
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/screen_messenger.png" width="200px" height="350px" />
+
 
 ## Docs
 
