@@ -14,13 +14,13 @@ I built the classes and developed some of the functions.
 ### Use Cases
 ***
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/Use_Case.png" width="600px" height="350px" />
-<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/usecase_hugim.png" width="600px" height="350px" />
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/usecase_hugim.png" width="500px" height="350px" />
 ### Deployment Diagram
 ***
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/deploymentDiagram.png" width="600px" height="350px" />
 ### Sequence Diagram - Log In
 ***
-<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/sequenceDiagram_LogIn" width="600px" height="350px" />
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/sequenceDiagram_LogIn.png" width="600px" height="350px" />
 ### DB
 ***
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/db.JPG" width="600px" height="350px" />
