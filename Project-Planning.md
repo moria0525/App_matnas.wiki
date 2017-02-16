@@ -10,7 +10,7 @@
 |  16.1.17  |Meeting #2 with Mr.Roger Cohen - prototype       | Completed |
 |   18.1.17  |Meeting #3 with client - prototype      | Completed |
 |   1-11.2.17  |repair prototype, report and create video      | Completed |
-|   12.2.17  |submit report protote!!!!!!!!!!!!!      | Completed |
+|   12.2.17  |submit [Report Prototype](https://github.com/moria0525/App_matnas/wiki/Iteration-2---Prototype#report-prototype)      | Completed |
 |   12.2-1.4.17  |development      |  |
 |   |Meeting with Mr.Roger Cohen       |  |
 |   |Meeting #4 with client       | |
