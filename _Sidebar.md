@@ -4,5 +4,5 @@ Iterations:
  * [[Iteration 0 - Starting]]
  * [[Iteration 1 - Proposition]]
 
-History
+History:
  * [[Project Planning]]
