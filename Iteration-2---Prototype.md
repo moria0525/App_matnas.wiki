@@ -18,6 +18,9 @@ I built the classes and developed some of the functions.
 ### Deployment Diagram
 ***
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/deploymentDiagram.png" width="600px" height="350px" />
+### Sequence Diagram - Log In
+***
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/sequenceDiagram_LogIn" width="600px" height="350px" />
 ### DB
 ***
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/db.JPG" width="600px" height="350px" />
