@@ -23,7 +23,7 @@ I built the classes and developed some of the functions.
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/sequenceDiagram_LogIn.png" width="600px" height="350px" />
 ### DB
 ***
-<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/db.JPG" width="600px" height="350px" />
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/db.JPG" width="600px" height="500px" />
 
 ## Docs
 
