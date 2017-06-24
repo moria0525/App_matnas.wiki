@@ -2,13 +2,13 @@
 
 * Iterations: 
    
- * [[Iteration 0 - Starting]]
- * [[Iteration 1 - Proposition]]
- * [[Iteration 2 - Prototype]]
- * [[Iteration 3 - Construction]]
+  * [[Iteration 0 - Starting]]
+  * [[Iteration 1 - Proposition]]
+  * [[Iteration 2 - Prototype]]
+  * [[Iteration 3 - Construction]]
 
-History:
- * [[Project Planning]]
+* History:
+  * [[Project Planning]]
 
 * Manuals:
     * [[User manual]]
@@ -17,4 +17,4 @@ History:
 * [[Team]]
 
 * Others:
-    * Course [Moodle](http://projects.jce.ac.il/moodle/)
+     * Course [Moodle](http://projects.jce.ac.il/moodle/)
