@@ -14,10 +14,11 @@
 |   12.2-1.4.17  |development      |  |
 |   |Meeting with Mr.Roger Cohen       |  |
 |   |Meeting #4 with client       | |
-|   2.4.17 |submit submit [Report Prototype](https://github.com/moria0525/App_matnas/wiki/Iteration-3---Construction #report-Construction)     |  |
-| 3.4-1.6.17  |devwlopment - con       | |
+|   2.4.17 |submit [Report Construction]https://github.com/moria0525/App_matnas/wiki/Iteration-3---Construction#report    |  |
+| 3.4-1.6.17  |deployment - con       | |
 |  4.6.17  |Meeting #5 with client       |  |
-|    |Meeting with Mr.Roger Cohen      |  |
-|19.6-21.7|finish project and delivery|
-
+|  in Mail  |Meeting with Mr.Roger Cohen      |  |
+|   21.6.17 |submit [Report Final]https://github.com/moria0525/App_matnas/wiki/Iteration-4---Delivery#report-final    |  |
+| 21.6.17 | Video [Video]https://github.com/moria0525/App_matnas/wiki/Iteration-4---Delivery#video                    |  |
+| 2.7.17 | test | | 
 
