@@ -32,6 +32,5 @@ I built the classes and developed some of the functions.
 
 ###video - Click on picture to watch
 
-***
-[![video - prototype](https://github.com/moria0525/App_matnas/blob/master/Docs/preview_video.JPG)](https://vimeo.com/203644299 "Click to Watch!")
+***[![video - prototype](https://github.com/moria0525/App_matnas/blob/master/Docs/preview_video.JPG)](https://vimeo.com/203644299 "Click to Watch!")
 
