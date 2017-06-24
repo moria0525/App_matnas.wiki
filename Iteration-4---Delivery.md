@@ -23,6 +23,8 @@ I finished building all the classes and arranging the design.
 
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/project.png" width="250px" height="500px" />
 
+<img src="https://github.com/moria0525/App_matnas/blob/master/Docs/projects.png" width="250px" height="500px" />
+
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/activities.png" width="250px" height="500px" />
 
 <img src="https://github.com/moria0525/App_matnas/blob/master/Docs/addBusiness.png" width="250px" height="500px" />
@@ -50,5 +52,4 @@ I finished building all the classes and arranging the design.
 
 ### video - Click on picture to watch
 
-<iframe src='https://app.emaze.com/@AORRIOOIT/final-project---moria-rabayoff?&autoplay&autoplay' width='960px' height='540px' seamless webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe><a href='https://www.emaze.com' target='_blank'><img src='https://app.emaze.com/css/images/embed.png' alt='Powered by emaze' style='margin: 5px; border: none;'></a>
-
+[![video](https://github.com/moria0525/App_matnas/blob/master/Docs/movie.png)](https://app.emaze.com/@AORRIOOIT/final-project---moria-rabayoff?autoplay "Click to Watch!")
